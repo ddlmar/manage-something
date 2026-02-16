@@ -5,7 +5,8 @@
     "test": "echo \"Error: no test specified\" && exit 1",
     "dev": "bun run --watch src/index.ts",
     "migrate": "bun run src/db/migrate/index.ts",
-    "format": "bunx prettier . --write"
+    "format": "bunx prettier . --write",
+    "lint": "bunx eslint ."
   },
   "dependencies": {
     "elysia": "latest",
@@ -13,8 +14,12 @@
   },
   "devDependencies": {
     "bun-types": "latest",
+    "eslint": "^10.0.0",
+    "globals": "^17.3.0",
+    "jiti": "^2.6.1",
     "lefthook": "^2.1.1",
-    "prettier": "3.8.1"
+    "prettier": "3.8.1",
+    "typescript-eslint": "^8.55.0"
   },
   "module": "src/index.js"
 }

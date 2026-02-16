@@ -4,3 +4,6 @@ pre-commit:
     format:
       run: bun run format
       glob: "*.ts"
+    lint:
+      run: bun run lint
+      glob: "*.ts"
