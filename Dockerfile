@@ -7,6 +7,7 @@ RUN bun install --frozen-lockfile
 
 COPY . .
 
-EXPOSE 3333
+ENV APP_PORT=${APP_PORT}
+EXPOSE ${APP_PORT}
 
 CMD ["bun", "run", "src/index.ts"]
