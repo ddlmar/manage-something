@@ -12,6 +12,7 @@
   },
   "devDependencies": {
     "bun-types": "latest",
+    "lefthook": "^2.1.1",
     "prettier": "3.8.1"
   },
   "module": "src/index.js"
